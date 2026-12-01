@@ -292,6 +292,7 @@
     "2607174",
     "2607176",
     "2607177",
+    "2607180",
     "2607182",
     "2607183",
     "2607184",
@@ -346,6 +347,7 @@
     "2608143",
     "2608145",
     "2608153",
+    "2608155",
     "2608158",
     "2608159",
     "2608160",
@@ -907,6 +909,14 @@
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2607177/icon_2607177.png"
     },
+    "hc1:2607180": {
+      "code": "2607180",
+      "title": "アンパンマン がっきでリズムあそび♪",
+      "release_date": "2026/12/14発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2607180",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2607180/icon_2607180.png"
+    },
     "hc1:2607182": {
       "code": "2607182",
       "title": "たまごっち すてっか～つき のりたまご～ご～！すなっく",
@@ -1138,6 +1148,14 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2608153",
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2608153/icon_2608153.png"
+    },
+    "hc1:2608155": {
+      "code": "2608155",
+      "title": "サンリオキャラクターズ ふわシャリ雪ごこちグミ",
+      "release_date": "2026/12/07発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2608155",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2608155/icon_2608155.png"
     },
     "hc1:2608234": {
       "code": "2608234",
