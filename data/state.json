@@ -549,7 +549,9 @@
     "2611159",
     "2611167",
     "2611168",
-    "2611170"
+    "2611170",
+    "2612001",
+    "2612002"
   ],
   "active_restock_codes": [
     "2604063",
@@ -1464,6 +1466,22 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2611036",
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2611036/icon_2611036.png"
+    },
+    "hc1:2612001": {
+      "code": "2612001",
+      "title": "マジョレットミニカープライムモデルヒストリックレーシング３",
+      "release_date": "2026/12/07発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612001",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612001/icon_2612001.png"
+    },
+    "hc1:2612002": {
+      "code": "2612002",
+      "title": "セボンスターサンエックスコラボver.",
+      "release_date": "2026/12/22発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612002",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612002/icon_2612002.png"
     },
     "hc3:2611070": {
       "code": "2611070",
