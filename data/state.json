@@ -406,6 +406,7 @@
     "2609048",
     "2609049",
     "2609054",
+    "2609055",
     "2609056",
     "2609062",
     "2609073",
@@ -1239,6 +1240,14 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2609054",
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609054/icon_2609054.png"
+    },
+    "hc1:2609055": {
+      "code": "2609055",
+      "title": "ちいかわ mitamemoブッククリップ2",
+      "release_date": "2026/12/05発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609055",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609055/icon_2609055.png"
     },
     "hc1:2609073": {
       "code": "2609073",
