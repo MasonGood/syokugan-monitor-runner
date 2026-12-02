@@ -379,6 +379,7 @@
     "2608201",
     "2608202",
     "2608204",
+    "2608205",
     "2608228",
     "2608229",
     "2608230",
@@ -392,6 +393,7 @@
     "2608243",
     "2609011",
     "2609012",
+    "2609013",
     "2609015",
     "2609016",
     "2609038",
@@ -1166,6 +1168,14 @@
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2608156/icon_2608156.png"
     },
+    "hc1:2608205": {
+      "code": "2608205",
+      "title": "アニメちいかわデコステッカーガムつき",
+      "release_date": "2026/12/05発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2608205",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2608205/icon_2608205.png"
+    },
     "hc1:2608234": {
       "code": "2608234",
       "title": "攻殻機動隊 スクエアコースターガム",
@@ -1197,6 +1207,14 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2609012",
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609012/icon_2609012.png"
+    },
+    "hc1:2609013": {
+      "code": "2609013",
+      "title": "ちいかわ シーリングピンズ",
+      "release_date": "2026/12/05発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609013",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609013/icon_2609013.png"
     },
     "hc1:2609048": {
       "code": "2609048",
