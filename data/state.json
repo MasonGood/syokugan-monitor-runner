@@ -409,6 +409,7 @@
     "2609011",
     "2609012",
     "2609013",
+    "2609014",
     "2609015",
     "2609016",
     "2609038",
@@ -1300,6 +1301,14 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2609012",
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609012/icon_2609012.png"
+    },
+    "hc1:2609014": {
+      "code": "2609014",
+      "title": "ちいかわ mitamemo缶バッジ3",
+      "release_date": "2026/12/11発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609014",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609014/icon_2609014.png"
     },
     "hc1:2609048": {
       "code": "2609048",
