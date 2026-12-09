@@ -574,6 +574,9 @@
     "2612001",
     "2612002",
     "2612003",
+    "2612020",
+    "2612021",
+    "2612022",
     "2612031"
   ],
   "active_restock_codes": [
@@ -1593,6 +1596,30 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2611170",
       "section": "hc3",
       "image_url": "https://syokugan-ohkoku.com/shohin/2611170/icon_2611170.png"
+    },
+    "hc3:2612020": {
+      "code": "2612020",
+      "title": "キラぷるステッカー お茶犬 〔2026/12/23締切〕",
+      "release_date": "2027/03/15発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612020",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612020/icon_2612020.png"
+    },
+    "hc3:2612021": {
+      "code": "2612021",
+      "title": "すらいどきゃん／アナと雪の女王 〔2026/12/23締切〕",
+      "release_date": "2027/03/15発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612021",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612021/icon_2612021.png"
+    },
+    "hc3:2612022": {
+      "code": "2612022",
+      "title": "プチキャン mojojojo 〔2026/12/23締切〕",
+      "release_date": "2027/04/05発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612022",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612022/icon_2612022.png"
     },
     "hc7:2604063": {
       "code": "2604063",
