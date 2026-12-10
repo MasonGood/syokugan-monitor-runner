@@ -578,7 +578,13 @@
     "2612020",
     "2612021",
     "2612022",
-    "2612031"
+    "2612031",
+    "2612079",
+    "2612080",
+    "2612081",
+    "2612082",
+    "2612083",
+    "2612084"
   ],
   "active_restock_codes": [
     "2604063",
@@ -1629,6 +1635,54 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2612022",
       "section": "hc3",
       "image_url": "https://syokugan-ohkoku.com/shohin/2612022/icon_2612022.png"
+    },
+    "hc3:2612079": {
+      "code": "2612079",
+      "title": "ブックマークコレクション 銀魂 Vol.2 2枚入り 〔2027/1/6締切〕",
+      "release_date": "2027/03/16発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612079",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612079/icon_2612079.png"
+    },
+    "hc3:2612080": {
+      "code": "2612080",
+      "title": "モバイルステッカーコレクション アイシールド21 〔2027/1/6締切〕",
+      "release_date": "2027/03/16発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612080",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612080/icon_2612080.png"
+    },
+    "hc3:2612081": {
+      "code": "2612081",
+      "title": "ブックマークコレクション ワールドトリガー 〔2027/1/6締切〕",
+      "release_date": "2027/03/23発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612081",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612081/icon_2612081.png"
+    },
+    "hc3:2612082": {
+      "code": "2612082",
+      "title": "ブックマークコレクション 刀剣乱舞ONLINE 御伴散歩 Vol.5 〔2027/1/6締切〕",
+      "release_date": "2027/03/23発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612082",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612082/icon_2612082.png"
+    },
+    "hc3:2612083": {
+      "code": "2612083",
+      "title": "チケットライクコレクション つながる！刀剣乱舞ONLINE Vol.7 〔2027/1/6締切〕",
+      "release_date": "2027/03/23発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612083",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612083/icon_2612083.png"
+    },
+    "hc3:2612084": {
+      "code": "2612084",
+      "title": "モバイルステッカーコレクション 黒子のバスケ 〔2027/1/6締切〕",
+      "release_date": "2027/04/20発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612084",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612084/icon_2612084.png"
     },
     "hc7:2604063": {
       "code": "2604063",
