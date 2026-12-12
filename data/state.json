@@ -603,6 +603,7 @@
     "2607120",
     "2609179",
     "2609234",
+    "2609236",
     "2610019",
     "2610160",
     "2610161",
@@ -1597,6 +1598,14 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2609234",
       "section": "hc7",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609234/icon_2609234.png"
+    },
+    "hc7:2609236": {
+      "code": "2609236",
+      "title": "【初音ミクシリーズ】きらめく夜空の物語再販",
+      "release_date": "2026/12/23発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609236",
+      "section": "hc7",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609236/icon_2609236.png"
     },
     "hc7:2610019": {
       "code": "2610019",
