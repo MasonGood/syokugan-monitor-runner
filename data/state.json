@@ -421,6 +421,8 @@
     "2609047",
     "2609048",
     "2609049",
+    "2609051",
+    "2609052",
     "2609054",
     "2609055",
     "2609056",
@@ -437,6 +439,8 @@
     "2609087",
     "2609088",
     "2609089",
+    "2609093",
+    "2609097",
     "2609158",
     "2609159",
     "2609160",
@@ -476,6 +480,7 @@
     "2609223",
     "2609234",
     "2609239",
+    "2609243",
     "2610051",
     "2610056",
     "2610057",
@@ -543,6 +548,7 @@
     "2611076",
     "2611077",
     "2611078",
+    "2611113",
     "2611115",
     "2611121",
     "2611122",
@@ -579,6 +585,10 @@
     "2612021",
     "2612022",
     "2612031",
+    "2612075",
+    "2612076",
+    "2612077",
+    "2612078",
     "2612079",
     "2612080",
     "2612081",
@@ -1332,6 +1342,22 @@
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609049/icon_2609049.png"
     },
+    "hc1:2609051": {
+      "code": "2609051",
+      "title": "ジョジョの奇妙な冒険 ダイヤモンドは砕けな い STAND",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609051",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609051/icon_2609051.png"
+    },
+    "hc1:2609052": {
+      "code": "2609052",
+      "title": "HUNTER×HUNTER DesQ DESKTOP HUNTER 7",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609052",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609052/icon_2609052.png"
+    },
     "hc1:2609054": {
       "code": "2609054",
       "title": "くじポン! Hello Kitty SURPRISE MIX",
@@ -1411,6 +1437,22 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2609089",
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609089/icon_2609089.png"
+    },
+    "hc1:2609093": {
+      "code": "2609093",
+      "title": "アベンジャーズマンチョコ",
+      "release_date": "2026/12/15発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609093",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609093/icon_2609093.png"
+    },
+    "hc1:2609097": {
+      "code": "2609097",
+      "title": "たまごっちチョコ缶２",
+      "release_date": "2027/01/11発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609097",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609097/icon_2609097.png"
     },
     "hc1:2609159": {
       "code": "2609159",
@@ -1500,6 +1542,14 @@
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609222/icon_2609222.png"
     },
+    "hc1:2609243": {
+      "code": "2609243",
+      "title": "ちいかわチョコデコ缶",
+      "release_date": "2027/01/11発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609243",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609243/icon_2609243.png"
+    },
     "hc1:2610051": {
       "code": "2610051",
       "title": "ドラゴンクエスト ウェポンズコレクションVol.2",
@@ -1564,6 +1614,14 @@
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2611036/icon_2611036.png"
     },
+    "hc1:2611113": {
+      "code": "2611113",
+      "title": "サンリオキャラクターズシールクッキー５",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2611113",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2611113/icon_2611113.png"
+    },
     "hc1:2612001": {
       "code": "2612001",
       "title": "マジョレットミニカープライムモデルヒストリックレーシング３",
@@ -1595,6 +1653,38 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2612031",
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2612031/icon_2612031.png"
+    },
+    "hc1:2612075": {
+      "code": "2612075",
+      "title": "ポケモンカードグミ ハドウシーカー",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612075",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612075/icon_2612075.png"
+    },
+    "hc1:2612076": {
+      "code": "2612076",
+      "title": "サンリオぬいチャーム",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612076",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612076/icon_2612076.png"
+    },
+    "hc1:2612077": {
+      "code": "2612077",
+      "title": "プリンセスブローチスナック",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612077",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612077/icon_2612077.png"
+    },
+    "hc1:2612078": {
+      "code": "2612078",
+      "title": "サンリオ星ちょこ クランチ２",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612078",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612078/icon_2612078.png"
     },
     "hc3:2612020": {
       "code": "2612020",
