@@ -603,11 +603,14 @@
     "2607120",
     "2609179",
     "2609234",
+    "2609235",
     "2609236",
     "2610019",
     "2610160",
     "2610161",
-    "2611115"
+    "2611115",
+    "2611118",
+    "2611119"
   ],
   "monitored_sections": [
     "hc1",
@@ -1599,6 +1602,14 @@
       "section": "hc7",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609234/icon_2609234.png"
     },
+    "hc7:2609235": {
+      "code": "2609235",
+      "title": "HELLO KITTY Words Collection再販",
+      "release_date": "2026/12/23発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609235",
+      "section": "hc7",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609235/icon_2609235.png"
+    },
     "hc7:2609236": {
       "code": "2609236",
       "title": "【初音ミクシリーズ】きらめく夜空の物語再販",
@@ -1638,6 +1649,22 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2611115",
       "section": "hc7",
       "image_url": "https://syokugan-ohkoku.com/shohin/2611115/icon_2611115.png"
+    },
+    "hc7:2611118": {
+      "code": "2611118",
+      "title": "ポケモン 和の窓（再販）",
+      "release_date": "2026/12/23発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2611118",
+      "section": "hc7",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2611118/icon_2611118.png"
+    },
+    "hc7:2611119": {
+      "code": "2611119",
+      "title": "PokemonGEMSTONECOLLECTON 光り輝くし",
+      "release_date": "2026/12/26発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2611119",
+      "section": "hc7",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2611119/icon_2611119.png"
     }
   }
 }
