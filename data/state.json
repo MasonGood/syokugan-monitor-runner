@@ -594,7 +594,11 @@
     "2612081",
     "2612082",
     "2612083",
-    "2612084"
+    "2612084",
+    "2612091",
+    "2612092",
+    "2612093",
+    "2612094"
   ],
   "active_restock_codes": [
     "2604063",
@@ -1537,6 +1541,38 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2612084",
       "section": "hc3",
       "image_url": "https://syokugan-ohkoku.com/shohin/2612084/icon_2612084.png"
+    },
+    "hc3:2612091": {
+      "code": "2612091",
+      "title": "サンリオキャラクターズ ROCKMONO ドラムス 〔2027/1/18締切〕",
+      "release_date": "2027/02/08発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612091",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612091/icon_2612091.png"
+    },
+    "hc3:2612092": {
+      "code": "2612092",
+      "title": "サンリオキャラクターズおでかけスタイル クリアマルチケース 〔2027/1/18締切〕",
+      "release_date": "2027/03/01発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612092",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612092/icon_2612092.png"
+    },
+    "hc3:2612093": {
+      "code": "2612093",
+      "title": "鬼滅の刃 メモリアルアクスタ 〔2027/1/18締切〕",
+      "release_date": "2027/03/08発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612093",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612093/icon_2612093.png"
+    },
+    "hc3:2612094": {
+      "code": "2612094",
+      "title": "サンリオキャラクターズ ぷに×らばシリコンポーチ 〔2027/1/18締切〕",
+      "release_date": "2027/05/17発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612094",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612094/icon_2612094.png"
     },
     "hc7:2604063": {
       "code": "2604063",
