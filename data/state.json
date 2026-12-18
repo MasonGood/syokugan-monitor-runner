@@ -481,6 +481,7 @@
     "2609234",
     "2609239",
     "2609243",
+    "2610049",
     "2610051",
     "2610056",
     "2610057",
@@ -1357,6 +1358,14 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2609243",
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609243/icon_2609243.png"
+    },
+    "hc1:2610049": {
+      "code": "2610049",
+      "title": "ちいかわmitamemoカップコースター",
+      "release_date": "2026/12/21発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610049",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610049/icon_2610049.png"
     },
     "hc1:2610051": {
       "code": "2610051",
