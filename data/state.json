@@ -427,6 +427,10 @@
     "2609055",
     "2609056",
     "2609062",
+    "2609065",
+    "2609069",
+    "2609070",
+    "2609072",
     "2609073",
     "2609074",
     "2609075",
@@ -436,11 +440,15 @@
     "2609079",
     "2609080",
     "2609081",
+    "2609082",
     "2609087",
     "2609088",
     "2609089",
     "2609093",
+    "2609094",
     "2609097",
+    "2609098",
+    "2609099",
     "2609158",
     "2609159",
     "2609160",
@@ -478,6 +486,8 @@
     "2609221",
     "2609222",
     "2609223",
+    "2609224",
+    "2609230",
     "2609234",
     "2609239",
     "2609243",
@@ -495,6 +505,7 @@
     "2610075",
     "2610076",
     "2610077",
+    "2610084",
     "2610085",
     "2610086",
     "2610087",
@@ -525,6 +536,8 @@
     "2610150",
     "2610152",
     "2610153",
+    "2610154",
+    "2610156",
     "2610157",
     "2610159",
     "2610161",
@@ -1200,6 +1213,22 @@
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2608158/icon_2608158.png"
     },
+    "hc1:2608231": {
+      "code": "2608231",
+      "title": "海上自衛隊横須賀基地",
+      "release_date": "2027/01/11発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2608231",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2608231/icon_2608231.png"
+    },
+    "hc1:2608232": {
+      "code": "2608232",
+      "title": "サンリオキャラクターズ ふにゅまるクッションキーホルダー",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2608232",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2608232/icon_2608232.png"
+    },
     "hc1:2609012": {
       "code": "2609012",
       "title": "プリキュアクロニクル ロングステッカー",
@@ -1248,6 +1277,38 @@
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609054/icon_2609054.png"
     },
+    "hc1:2609065": {
+      "code": "2609065",
+      "title": "びっくらたまご どうぶつの森",
+      "release_date": "2027/01/12発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609065",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609065/icon_2609065.png"
+    },
+    "hc1:2609069": {
+      "code": "2609069",
+      "title": "びっくらたまご ポケットモンスターメタモンといっしょ！ V",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609069",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609069/icon_2609069.png"
+    },
+    "hc1:2609070": {
+      "code": "2609070",
+      "title": "びっくらたまご バスポッピング アイカツ！シリーズ ふろふち",
+      "release_date": "2027/01/28発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609070",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609070/icon_2609070.png"
+    },
+    "hc1:2609072": {
+      "code": "2609072",
+      "title": "【再販】びっくらたまご かわゆいヘアゴムたまごっち",
+      "release_date": "2027/01/22発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609072",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609072/icon_2609072.png"
+    },
     "hc1:2609073": {
       "code": "2609073",
       "title": "サンエックスユニバースキャラクリアフォト",
@@ -1280,6 +1341,14 @@
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609081/icon_2609081.png"
     },
+    "hc1:2609082": {
+      "code": "2609082",
+      "title": "プチキャン 刀剣乱舞ONLINE 其の３",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609082",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609082/icon_2609082.png"
+    },
     "hc1:2609088": {
       "code": "2609088",
       "title": "バズコレ（ｍｏｊｏｊｏｊｏ２）",
@@ -1296,6 +1365,14 @@
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609093/icon_2609093.png"
     },
+    "hc1:2609094": {
+      "code": "2609094",
+      "title": "ハイキュー!! ぷに×らばシリコンポーチ",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609094",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609094/icon_2609094.png"
+    },
     "hc1:2609097": {
       "code": "2609097",
       "title": "たまごっちチョコ缶２",
@@ -1303,6 +1380,22 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2609097",
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609097/icon_2609097.png"
+    },
+    "hc1:2609098": {
+      "code": "2609098",
+      "title": "ｍｏｆｕｓａｎｄ ちょこぶろほるだー",
+      "release_date": "2027/01/11発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609098",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609098/icon_2609098.png"
+    },
+    "hc1:2609099": {
+      "code": "2609099",
+      "title": "星のカービィ ちょこぶろほるだー",
+      "release_date": "2027/01/11発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609099",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609099/icon_2609099.png"
     },
     "hc1:2609164": {
       "code": "2609164",
@@ -1352,6 +1445,30 @@
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609222/icon_2609222.png"
     },
+    "hc1:2609223": {
+      "code": "2609223",
+      "title": "モバイルステッカーコレクション＋HUNTER×HUNTER2",
+      "release_date": "2027/01/12発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609223",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609223/icon_2609223.png"
+    },
+    "hc1:2609224": {
+      "code": "2609224",
+      "title": "彩光キラキラカンバッジコレクション 銀魂",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609224",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609224/icon_2609224.png"
+    },
+    "hc1:2609230": {
+      "code": "2609230",
+      "title": "魔入りました!入間くん タロットアートクリアカード",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609230",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609230/icon_2609230.png"
+    },
     "hc1:2609243": {
       "code": "2609243",
       "title": "ちいかわチョコデコ缶",
@@ -1375,6 +1492,94 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2610051",
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2610051/icon_2610051.png"
+    },
+    "hc1:2610073": {
+      "code": "2610073",
+      "title": "NISSAN SILVIA Collection",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610073",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610073/icon_2610073.png"
+    },
+    "hc1:2610084": {
+      "code": "2610084",
+      "title": "ブックマークコレクション 刀剣乱舞ONLINE 御伴散歩 V",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610084",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610084/icon_2610084.png"
+    },
+    "hc1:2610085": {
+      "code": "2610085",
+      "title": "チケットライクコレクション つながる！刀剣乱舞ONLINE",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610085",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610085/icon_2610085.png"
+    },
+    "hc1:2610086": {
+      "code": "2610086",
+      "title": "モバイルステッカーコレクション ニューダンガンロンパＶ３",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610086",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610086/icon_2610086.png"
+    },
+    "hc1:2610087": {
+      "code": "2610087",
+      "title": "チケットライクコレクション ブルーロック",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610087",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610087/icon_2610087.png"
+    },
+    "hc1:2610088": {
+      "code": "2610088",
+      "title": "ぺたしきシールコレクション 賭博堕天録カイジ",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610088",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610088/icon_2610088.png"
+    },
+    "hc1:2610089": {
+      "code": "2610089",
+      "title": "ぺたしきしーるコレクション 妖怪ウォッチ♪",
+      "release_date": "2027/01/20発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610089",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610089/icon_2610089.png"
+    },
+    "hc1:2610090": {
+      "code": "2610090",
+      "title": "ブックマークコレクション D.Gray-man",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610090",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610090/icon_2610090.png"
+    },
+    "hc1:2610091": {
+      "code": "2610091",
+      "title": "モバイルステッカーコレクション 名探偵コナン Vol.6 2",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610091",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610091/icon_2610091.png"
+    },
+    "hc1:2610104": {
+      "code": "2610104",
+      "title": "LOVELETS妖怪ウォッチ〜ともだち紹介するニャン！〜",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610104",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610104/icon_2610104.png"
+    },
+    "hc1:2610105": {
+      "code": "2610105",
+      "title": "ちょこぶろっくしーる チアリステイルズ",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610105",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610105/icon_2610105.png"
     },
     "hc1:2610108": {
       "code": "2610108",
@@ -1407,6 +1612,30 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2610114",
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2610114/icon_2610114.png"
+    },
+    "hc1:2610152": {
+      "code": "2610152",
+      "title": "ﾓﾊﾞｲﾙｽﾃｯｶｰｺﾚｸｼｮﾝ ｱｲｶﾂｽﾀｰｽﾞ星々のProgress",
+      "release_date": "2027/01/22発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610152",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610152/icon_2610152.png"
+    },
+    "hc1:2610154": {
+      "code": "2610154",
+      "title": "ジョジョの奇妙な冒険ｽﾀｰﾀﾞｽﾄｸﾙｾｲﾀﾞｰｽ クリアフ",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610154",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610154/icon_2610154.png"
+    },
+    "hc1:2610156": {
+      "code": "2610156",
+      "title": "ジョジョの奇妙な冒険ｽﾀｰﾀﾞｽﾄｸﾙｾｲﾀﾞｰｽ ﾀﾞｲｶ",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610156",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610156/icon_2610156.png"
     },
     "hc1:2610159": {
       "code": "2610159",
