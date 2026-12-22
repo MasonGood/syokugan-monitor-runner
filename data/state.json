@@ -629,6 +629,7 @@
     "2610019",
     "2610160",
     "2610161",
+    "2611036",
     "2611115",
     "2611118",
     "2611119"
@@ -1734,6 +1735,14 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2610161",
       "section": "hc7",
       "image_url": "https://syokugan-ohkoku.com/shohin/2610161/icon_2610161.png"
+    },
+    "hc7:2611036": {
+      "code": "2611036",
+      "title": "おねがいアイプリ カードグミ４",
+      "release_date": "2026/12/14発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2611036",
+      "section": "hc7",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2611036/icon_2611036.png"
     },
     "hc7:2611115": {
       "code": "2611115",
