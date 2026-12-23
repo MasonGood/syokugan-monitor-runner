@@ -432,6 +432,7 @@
     "2609065",
     "2609069",
     "2609070",
+    "2609071",
     "2609072",
     "2609073",
     "2609074",
@@ -515,6 +516,8 @@
     "2610089",
     "2610090",
     "2610091",
+    "2610092",
+    "2610093",
     "2610094",
     "2610104",
     "2610105",
@@ -1204,6 +1207,14 @@
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609070/icon_2609070.png"
     },
+    "hc1:2609071": {
+      "code": "2609071",
+      "title": "びっくらたまごかわゆいヘアゴムたまごっちパラダイスVol.2",
+      "release_date": "2027/01/13発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609071",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609071/icon_2609071.png"
+    },
     "hc1:2609072": {
       "code": "2609072",
       "title": "【再販】びっくらたまご かわゆいヘアゴムたまごっち",
@@ -1395,6 +1406,22 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2610091",
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2610091/icon_2610091.png"
+    },
+    "hc1:2610092": {
+      "code": "2610092",
+      "title": "ﾓﾊﾞｲﾙｽﾃｯｶｰｺﾚｸｼｮﾝ たまごっち おしたまシリーズ",
+      "release_date": "2027/01/28発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610092",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610092/icon_2610092.png"
+    },
+    "hc1:2610093": {
+      "code": "2610093",
+      "title": "ぷちっとふれーむ たまごっち おしたまシリーズ",
+      "release_date": "2027/01/28発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610093",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610093/icon_2610093.png"
     },
     "hc1:2610104": {
       "code": "2610104",
