@@ -615,7 +615,11 @@
     "2612092",
     "2612093",
     "2612094",
-    "2612128"
+    "2612128",
+    "2612152",
+    "2612154",
+    "2612155",
+    "2612156"
   ],
   "active_restock_codes": [
     "2604063",
@@ -1647,6 +1651,38 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2612128",
       "section": "hc3",
       "image_url": "https://syokugan-ohkoku.com/shohin/2612128/icon_2612128.png"
+    },
+    "hc3:2612152": {
+      "code": "2612152",
+      "title": "チケットライクコレクション スーパーダンガンロンパ２ 〔2027/1/14締切〕",
+      "release_date": "2027/03/16発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612152",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612152/icon_2612152.png"
+    },
+    "hc3:2612154": {
+      "code": "2612154",
+      "title": "ぺたしきしーるコレクション 名探偵コナン Vol.2 〔2027/1/14締切〕",
+      "release_date": "2027/04/21発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612154",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612154/icon_2612154.png"
+    },
+    "hc3:2612155": {
+      "code": "2612155",
+      "title": "ブックマークコレクション 名探偵コナン Vol.7 2枚入り 〔2027/1/14締切〕",
+      "release_date": "2027/04/21発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612155",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612155/icon_2612155.png"
+    },
+    "hc3:2612156": {
+      "code": "2612156",
+      "title": "モバイルステッカーコレクション 名探偵コナン Vol.7 2枚入り 〔2027/1/14締切〕",
+      "release_date": "2027/04/28発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612156",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612156/icon_2612156.png"
     },
     "hc7:2604063": {
       "code": "2604063",
