@@ -629,10 +629,12 @@
     "2606138",
     "2606161",
     "2607120",
+    "2609053",
     "2609179",
     "2609234",
     "2609235",
     "2609236",
+    "2610015",
     "2610019",
     "2610160",
     "2610161",
@@ -1719,6 +1721,14 @@
       "section": "hc7",
       "image_url": "https://syokugan-ohkoku.com/shohin/2607120/icon_2607120.png"
     },
+    "hc7:2609053": {
+      "code": "2609053",
+      "title": "星のカービィ テラリウムコレクション あしたはあしたのかぜ",
+      "release_date": "2027/01/14発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609053",
+      "section": "hc7",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609053/icon_2609053.png"
+    },
     "hc7:2609179": {
       "code": "2609179",
       "title": "テラリウムコレクション10ポケモン30周年記念ver.",
@@ -1750,6 +1760,14 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2609236",
       "section": "hc7",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609236/icon_2609236.png"
+    },
+    "hc7:2610015": {
+      "code": "2610015",
+      "title": "リラックマ やすらぎ温泉(再生産)",
+      "release_date": "2027/01/27発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2610015",
+      "section": "hc7",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2610015/icon_2610015.png"
     },
     "hc7:2610019": {
       "code": "2610019",
