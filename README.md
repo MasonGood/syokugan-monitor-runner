@@ -31,12 +31,15 @@ and every recognized product card must be complete. A restock list may become
 empty only when the known empty-list shell is present. Truncated or unrecognized
 pages fail without clearing prior restock presence.
 
-Optional email images share a 15-second wait budget. Each image has one request
-with a socket timeout of at most five seconds and a one-megabyte size limit;
-combined image data is capped at five megabytes. DNS or slow reads cannot hold
-the mail path beyond the shared budget. Missing images fall back to complete
-text and HTML without those images. Confirmed SMTP acceptance is retained even if
-QUIT or connection cleanup fails; actual send failures leave state unchanged.
+Optional email images share a 60-second wait budget. Up to three workers reuse
+HTTPS connections to the shop, with a maximum 12-second socket timeout and
+two retries for transient failures. Image data is capped at one megabyte per
+image and five megabytes per email. Logs count embedded images, failed or
+skipped downloads, and products with no image URL separately. DNS or slow reads
+cannot hold the mail path beyond the shared budget. The single email retains
+complete text and HTML even when images are missing. Confirmed SMTP acceptance
+is retained even if QUIT or connection cleanup fails; actual send failures
+leave state unchanged.
 
 For notification modes, add repository Secrets named `SMTP_USERNAME`,
 `SMTP_AUTH_CODE`, and `EMAIL_TO`. The authorization code is a QQ SMTP app

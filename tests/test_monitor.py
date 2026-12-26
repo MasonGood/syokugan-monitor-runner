@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import copy
+import http.client
 import io
 import json
 import os
@@ -13,6 +14,7 @@ import threading
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
 from unittest.mock import patch
+from urllib.request import Request
 
 try:
     import monitor
@@ -34,6 +36,7 @@ LIST_1_URL = "https://syokugan-ohkoku.com/list-shohin.php?id=1"
 LIST_3_URL = "https://syokugan-ohkoku.com/list-shohin.php?id=3"
 LIST_7_URL = "https://syokugan-ohkoku.com/list-shohin.php?id=7"
 NEW_IMAGE_URL = "https://syokugan-ohkoku.com/images/new.png"
+PNG = b"\x89PNG\r\n\x1a\n"
 
 NEW_LIST_HTML = """
 <div class="item-wrap">
@@ -137,17 +140,48 @@ def list_page(cards):
     return '<!doctype html><html><body><div class="content-line">' + cards + LIST_END
 
 
+class ImageConnection:
+    """One persistent connection backed by the same fixtures as the lists."""
+
+    def __init__(self, server, host, timeout):
+        self.server = server
+        self.host = host
+        self.timeout = timeout
+        self.closed = False
+        self.sock = None
+
+    def request(self, method, path, *, headers):
+        assert method == "GET" and not self.closed
+        self.pending = Request(f"https://{self.host}{path}", headers=headers)
+
+    def getresponse(self):
+        response = self.server.image_request(self.pending, timeout=self.timeout)
+        response.status = getattr(response, "status", 200)
+        response.length = getattr(response, "length", len(response.getvalue()))
+        return response
+
+    def close(self):
+        self.closed = True
+
+
 class HTTPBoundary:
-    """Serve real HTML and image bytes at the external urlopen boundary."""
+    """Serve list HTML and images without opening network connections."""
 
     def __init__(self):
         self.pages = {
             LIST_1_URL: list_page(NEW_LIST_HTML),
             LIST_3_URL: list_page(PREORDER_LIST_HTML),
             LIST_7_URL: list_page(RESTOCK_LIST_HTML),
-            NEW_IMAGE_URL: b"\x89PNG\r\n\x1a\nsynthetic-test-image",
+            NEW_IMAGE_URL: PNG + b"synthetic-test-image",
         }
         self.requests = []
+        self.image_request = self
+        self.connections = []
+
+    def connect(self, host, *, timeout):
+        connection = ImageConnection(self, host, timeout)
+        self.connections.append(connection)
+        return connection
 
     def add_cards(self, url, cards):
         assert self.pages[url].endswith(LIST_END)
@@ -233,6 +267,7 @@ class MonitorTestCase(unittest.TestCase):
             patch.dict(os.environ, {**TEST_ENV, "STATE_FILE": str(self.state_file)})
         )
         self.enterContext(patch.object(monitor, "urlopen", self.http))
+        self.enterContext(patch.object(http.client, "HTTPSConnection", self.http.connect))
         self.enterContext(patch.object(smtplib, "SMTP_SSL", self.smtp))
 
     def seed_state(self, state=None):
@@ -823,7 +858,137 @@ class DeliverySafetyTests(MonitorTestCase):
         self.assertNotIn("cid:", message.get_body(("html",)).get_content())
         self.assertFalse(any(part.get_content_maintype() == "image" for part in message.walk()))
         self.assertEqual(self.read_state()["known_codes"], ["1001", "2002", "3001"])
+        self.assertIn("成功 0，失败 1", output)
         self.assert_no_sensitive_output(output)
+
+    def test_two_transient_failures_recover_without_replaying_mail(self):
+        self.seed_state()
+        attempts = []
+
+        def flaky(request, *, timeout):
+            attempts.append(timeout)
+            if len(attempts) == 1:
+                raise TimeoutError(SYNTHETIC_AUTH_CODE)
+            if len(attempts) == 2:
+                response = io.BytesIO(b"unavailable")
+                response.status = 503
+                return response
+            return self.http(request, timeout=timeout)
+
+        self.http.image_request = flaky
+        with patch.object(monitor, "IMAGE_RETRY_DELAYS", (0, 0)):
+            _, output = self.run_monitor()
+            self.run_monitor()
+
+        self.assertEqual(len(attempts), 3)
+        self.assertGreater(attempts[0], 5)
+        self.assertEqual(len(self.smtp.messages), 1)
+        self.assertIn("cid:product-0-2002", self.smtp.messages[0].get_body(("html",)).get_content())
+        self.assertIn("成功 1，失败 0", output)
+        self.assertTrue(all(c.closed for c in self.http.connections))
+        self.assert_no_sensitive_output(output)
+
+    def test_exhausted_retries_keep_text_and_count_missing_urls_separately(self):
+        self.seed_state()
+        self.http.add_cards(LIST_7_URL, NEW_RESTOCK_HTML)
+        self.http.pages[NEW_IMAGE_URL] = TimeoutError(SYNTHETIC_AUTH_CODE)
+        with patch.object(monitor, "IMAGE_RETRY_DELAYS", (0, 0)):
+            _, output = self.run_monitor()
+        self.assertEqual(self.http.requests.count(NEW_IMAGE_URL), 3)
+        self.assertIn("成功 0，失败 1，无图 1", output)
+        self.assert_no_sensitive_output(output)
+        self.assertEqual(len(self.smtp.messages), 1)
+        body = self.smtp.messages[0].get_body(("plain",)).get_content()
+        self.assertIn("Returning Figure", body)
+        self.assertIn("Brand New", body)
+
+    def test_bad_images_do_not_displace_valid_images_or_drop_text(self):
+        self.seed_state()
+        for code in ("2003", "2004"):
+            self.http.add_cards(
+                LIST_1_URL,
+                NEW_PRODUCT_HTML.replace("2002", code).replace("new.png", f"{code}.png"),
+            )
+        requests = []
+
+        def mixed(request, *, timeout):
+            requests.append(request.full_url)
+            if request.full_url == NEW_IMAGE_URL:
+                return self.http(request, timeout=timeout)
+            response = io.BytesIO(b"<html>Not available</html>")
+            response.status = 404 if request.full_url.endswith("2003.png") else 200
+            return response
+
+        self.http.image_request = mixed
+        _, output = self.run_monitor()
+        self.assertEqual(len(requests), 3)
+        self.assertIn("成功 1，失败 2，无图 0", output)
+        self.assertEqual(len(self.smtp.messages), 1)
+        message = self.smtp.messages[0]
+        html = message.get_body(("html",)).get_content()
+        self.assertEqual(html.count('src="cid:'), 1)
+        self.assertIn('src="cid:product-2-2002@syokugan-monitor"', html)
+        self.assertEqual(message.get_body(("plain",)).get_content().count("Brand New"), 3)
+
+    def test_truncated_image_is_retried_before_embedding(self):
+        self.seed_state()
+
+        def truncated_once(request, *, timeout):
+            response = self.http(request, timeout=timeout)
+            if self.http.requests.count(NEW_IMAGE_URL) == 1:
+                partial = io.BytesIO(PNG)
+                partial.length = len(response.getvalue())
+                return partial
+            return response
+
+        self.http.image_request = truncated_once
+        with patch.object(monitor, "IMAGE_RETRY_DELAYS", (0, 0)):
+            _, output = self.run_monitor()
+        self.assertEqual(self.http.requests.count(NEW_IMAGE_URL), 2)
+        self.assertIn("成功 1，失败 0", output)
+        self.assertEqual(len(self.smtp.messages), 1)
+        image = next(p for p in self.smtp.messages[0].walk() if p.get_content_type() == "image/png")
+        self.assertEqual(image.get_payload(decode=True), self.http.pages[NEW_IMAGE_URL])
+
+    def test_large_batch_reuses_connections_and_preserves_image_identity(self):
+        self.seed_state()
+        for code in range(2003, 2029):
+            self.http.add_cards(
+                LIST_1_URL, NEW_PRODUCT_HTML.replace("2002", str(code))
+                .replace("new.png", f"{code}.png")
+            )
+            self.http.pages[NEW_IMAGE_URL.replace("new.png", f"{code}.png")] = (
+                PNG + str(code).encode()
+            )
+        second_started = threading.Event()
+
+        def out_of_order(request, *, timeout):
+            if request.full_url.endswith("/2028.png"):
+                if not second_started.wait(1):
+                    raise AssertionError("Downloads ran serially")
+            elif request.full_url.endswith("/2027.png"):
+                second_started.set()
+            return self.http(request, timeout=timeout)
+
+        self.http.image_request = out_of_order
+        _, output = self.run_monitor()
+        self.assertEqual(monitor.IMAGE_BUDGET_SECONDS, 60)
+        self.assertTrue(second_started.is_set())
+        self.assertLessEqual(len(self.http.connections), 3)
+        self.assertTrue(all(c.closed for c in self.http.connections))
+        self.assertEqual(len(self.smtp.messages), 1)
+        self.assertIn("成功 27，失败 0", output)
+        message = self.smtp.messages[0]
+        html = message.get_body(("html",)).get_content()
+        images = [part for part in message.walk() if part.get_content_maintype() == "image"]
+        self.assertEqual(len(images), 27)
+        for index, image in enumerate(images):
+            code = 2028 - index
+            cid = f"product-{index}-{code}@syokugan-monitor"
+            self.assertEqual(image["Content-ID"], f"<{cid}>")
+            self.assertIn(f'src="cid:{cid}"', html)
+            expected = self.http.pages[NEW_IMAGE_URL] if code == 2002 else PNG + str(code).encode()
+            self.assertEqual(image.get_payload(decode=True), expected)
 
     def test_stalled_optional_images_cannot_delay_text_delivery_past_budget(self):
         self.seed_state()
@@ -853,8 +1018,8 @@ class DeliverySafetyTests(MonitorTestCase):
             finally:
                 delivery_finished.set()
 
+        self.http.image_request = stalled_image
         with (
-            patch.object(monitor, "urlopen", stalled_image),
             patch.object(monitor, "IMAGE_BUDGET_SECONDS", 0.03, create=True),
             patch.object(monitor.time, "sleep"),
         ):
@@ -874,7 +1039,8 @@ class DeliverySafetyTests(MonitorTestCase):
                     "cid:", self.smtp.messages[0].get_body(("html",)).get_content()
                 )
                 self.assertIn("extra-9", self.read_state()["known_codes"])
-                self.assertLessEqual(image_requests[0], 5)
+                self.assertTrue(all(0 < timeout <= 0.03 for timeout in image_requests))
+                self.assertIn("成功 0，失败 11", outcomes[0][1])
             finally:
                 release_image.set()
                 runner.join(2)
@@ -882,7 +1048,7 @@ class DeliverySafetyTests(MonitorTestCase):
 
     def test_oversized_image_is_omitted_without_blocking_delivery(self):
         self.seed_state()
-        self.http.pages[NEW_IMAGE_URL] = b"x" * 1_000_001
+        self.http.pages[NEW_IMAGE_URL] = PNG.ljust(1_000_001, b"x")
 
         status, _ = self.run_monitor()
 
@@ -896,15 +1062,16 @@ class DeliverySafetyTests(MonitorTestCase):
 
     def test_combined_image_limit_preserves_all_product_text(self):
         self.seed_state()
-        self.http.pages[NEW_IMAGE_URL] = b"x" * 1_000_000
+        self.http.pages[NEW_IMAGE_URL] = PNG.ljust(1_000_000, b"x")
         for index in range(6):
             self.http.add_cards(
                 LIST_1_URL, NEW_PRODUCT_HTML.replace("2002", f"extra-{index}")
             )
 
-        status, _ = self.run_monitor()
+        status, output = self.run_monitor()
 
         self.assertEqual(status, 0)
+        self.assertIn("成功 5，失败 2", output)
         message = self.smtp.messages[0]
         self.assertEqual(
             message.get_body(("plain",)).get_content().count("Brand New <Special>"), 7
@@ -916,7 +1083,7 @@ class DeliverySafetyTests(MonitorTestCase):
     def test_test_notification_never_modifies_existing_state(self):
         before = self.seed_state()
         self.http.pages["https://syokugan-ohkoku.com/images/existing.jpg"] = (
-            b"synthetic-test-jpeg"
+            b"\xff\xd8\xffsynthetic-test-jpeg"
         )
 
         status, output = self.run_monitor(["--test-notification"])

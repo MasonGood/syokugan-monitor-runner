@@ -4,8 +4,8 @@
 from __future__ import annotations
 
 import argparse
+import http.client
 import json
-import mimetypes
 import os
 import queue
 import re
@@ -21,11 +21,16 @@ from html.parser import HTMLParser
 from pathlib import Path
 from typing import Iterable
 from urllib.error import HTTPError, URLError
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 
 
 SITE_URL = "https://syokugan-ohkoku.com/index.php"
+SHOP_HOST = urlsplit(SITE_URL).netloc
+USER_AGENT = (
+    "Mozilla/5.0 (compatible; SyokuganNewProductMonitor/1.0; "
+    "+https://syokugan-ohkoku.com/)"
+)
 DEFAULT_STATE_FILE = Path(__file__).parent / "data" / "state.json"
 DEFAULT_SECTIONS = ("hc1", "hc3", "hc7")
 RESTOCK_SECTION = "hc7"
@@ -48,8 +53,10 @@ SECTION_NAMES = {
     "hc7": "再入荷",
 }
 CODE_RE = re.compile(r"(?:\?|&)code=([A-Za-z0-9_-]+)")
-IMAGE_BUDGET_SECONDS = 15
-IMAGE_TIMEOUT_SECONDS = 5
+IMAGE_BUDGET_SECONDS = 60
+IMAGE_TIMEOUT_SECONDS = 12
+IMAGE_WORKERS = 3
+IMAGE_RETRY_DELAYS = (0.5, 1.0)
 MAX_IMAGE_BYTES = 1_000_000
 MAX_EMBEDDED_IMAGE_BYTES = 5_000_000
 
@@ -261,12 +268,7 @@ def http_request(
     attempts: int = 3,
     max_bytes: int | None = None,
 ) -> bytes:
-    headers = {
-        "User-Agent": (
-            "Mozilla/5.0 (compatible; SyokuganNewProductMonitor/1.0; "
-            "+https://syokugan-ohkoku.com/)"
-        )
-    }
+    headers = {"User-Agent": USER_AGENT}
     if data is not None:
         headers["Content-Type"] = content_type
     request = Request(url, data=data, headers=headers)
@@ -477,62 +479,137 @@ def build_html_notification(
     )
 
 
+def _image_subtype(data: bytes) -> str:
+    # A maintenance page can return HTTP 200 at a valid image URL.
+    if data.startswith(b"\x89PNG\r\n\x1a\n"):
+        return "png"
+    if data.startswith(b"\xff\xd8\xff"):
+        return "jpeg"
+    if data.startswith((b"GIF87a", b"GIF89a")):
+        return "gif"
+    if data.startswith(b"RIFF") and data[8:12] == b"WEBP":
+        return "webp"
+    raise ValueError("无法识别图片格式")
+
+
+class _ImageClient:
+    """One reusable shop connection per worker; never share sockets across threads."""
+
+    def __init__(self) -> None:
+        self.connection: http.client.HTTPSConnection | None = None
+
+    def close(self) -> None:
+        if self.connection is not None:
+            self.connection.close()
+            self.connection = None
+
+    def _request(self, target: str, timeout: float) -> bytes:
+        if self.connection is None:
+            self.connection = http.client.HTTPSConnection(SHOP_HOST, timeout=timeout)
+        else:
+            self.connection.timeout = timeout
+            if self.connection.sock is not None:
+                self.connection.sock.settimeout(timeout)
+        self.connection.request("GET", target, headers={"User-Agent": USER_AGENT})
+        with self.connection.getresponse() as response:
+            if response.status in (408, 429) or 500 <= response.status < 600:
+                raise http.client.HTTPException("图片服务暂时不可用")
+            if response.status != 200:
+                raise ValueError("图片请求失败")
+            length = response.length
+            if length is not None and length > MAX_IMAGE_BYTES:
+                raise ValueError("图片超过大小限制")
+            data = response.read(MAX_IMAGE_BYTES + 1)
+            if len(data) > MAX_IMAGE_BYTES:
+                raise ValueError("图片超过大小限制")
+            if length is not None and len(data) < length:
+                raise http.client.IncompleteRead(data, length - len(data))
+            return data
+
+    def download(
+        self, url: str, deadline: float, stop: threading.Event
+    ) -> tuple[bytes, str, str] | None:
+        parsed = urlsplit(url)
+        if parsed.scheme != "https" or parsed.netloc.lower() not in (
+            SHOP_HOST, SHOP_HOST + ":443"
+        ):
+            return None
+        target = parsed.path + ("?" + parsed.query if parsed.query else "")
+        for delay in (0, *IMAGE_RETRY_DELAYS):
+            if delay >= deadline - time.monotonic() or stop.wait(delay):
+                return None
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                return None
+            try:
+                data = self._request(target, min(IMAGE_TIMEOUT_SECONDS, remaining))
+                return data, _image_subtype(data), Path(parsed.path).name
+            except (OSError, http.client.HTTPException):
+                self.close()
+        return None
+
+
 def download_notification_images(
     products: list[Product],
 ) -> list[tuple[int, bytes, str, str]]:
     deadline = time.monotonic() + IMAGE_BUDGET_SECONDS
-    results: queue.Queue = queue.Queue()
+    pending: queue.SimpleQueue = queue.SimpleQueue()
+    for index, product in enumerate(products):
+        if product.image_url:
+            pending.put((index, product.image_url))
+    requested = pending.qsize()
+    images: list[tuple[int, bytes, str, str]] = []
+    total_bytes = 0
+    lock = threading.Lock()
     stop = threading.Event()
 
     def download() -> None:
-        total_bytes = 0
-        for index, product in enumerate(products):
-            remaining = deadline - time.monotonic()
-            if stop.is_set() or remaining <= 0:
-                break
-            if not product.image_url:
-                continue
-            try:
-                mime_type = mimetypes.guess_type(product.image_url)[0] or "image/png"
-                maintype, subtype = mime_type.split("/", 1)
-                if maintype != "image":
-                    raise ValueError("不是图片类型")
-                image_data = http_request(
-                    product.image_url,
-                    timeout=min(IMAGE_TIMEOUT_SECONDS, remaining),
-                    attempts=1,
-                    max_bytes=min(MAX_IMAGE_BYTES, MAX_EMBEDDED_IMAGE_BYTES - total_bytes),
-                )
-                if stop.is_set() or time.monotonic() >= deadline:
-                    break
-                filename = Path(product.image_url.split("?", 1)[0]).name
-                total_bytes += len(image_data)
-                results.put((index, image_data, subtype, filename))
-                if total_bytes >= MAX_EMBEDDED_IMAGE_BYTES:
-                    break
-            except Exception:
-                results.put(None)
-
-    # DNS, redirects and slow trickle reads need not obey a socket timeout.
-    # This worker owns no SMTP/state objects and cannot delay process exit.
-    worker = threading.Thread(target=download, daemon=True, name="optional-images")
-    worker.start()
-    worker.join(max(0, deadline - time.monotonic()))
-    stop.set()
-    images = []
-    failed = worker.is_alive()
-    while True:
+        nonlocal total_bytes
+        client = _ImageClient()
         try:
-            result = results.get_nowait()
-        except queue.Empty:
-            break
-        if result is None:
-            failed = True
-        else:
-            images.append(result)
-    if failed:
-        print("部分商品图片不可用或下载超时，继续发送文字内容")
-    return images
+            while not stop.is_set() and time.monotonic() < deadline:
+                try:
+                    index, url = pending.get_nowait()
+                except queue.Empty:
+                    break
+                try:
+                    result = client.download(url, deadline, stop)
+                except Exception:
+                    # Optional images must not expose exception details in public logs.
+                    client.close()
+                    continue
+                if result is None:
+                    continue
+                with lock:
+                    if stop.is_set() or time.monotonic() >= deadline:
+                        break
+                    size = len(result[0])
+                    if total_bytes + size > MAX_EMBEDDED_IMAGE_BYTES:
+                        continue
+                    total_bytes += size
+                    images.append((index, *result))
+                    if total_bytes == MAX_EMBEDDED_IMAGE_BYTES:
+                        stop.set()
+        finally:
+            client.close()
+
+    # DNS and slow reads can outlive socket timeouts. Workers own no SMTP/state
+    # objects and may not append late results after the shared deadline.
+    workers = [
+        threading.Thread(target=download, daemon=True, name=f"optional-images-{i}")
+        for i in range(min(IMAGE_WORKERS, requested))
+    ]
+    for worker in workers:
+        worker.start()
+    for worker in workers:
+        worker.join(max(0, deadline - time.monotonic()))
+    with lock:
+        stop.set()
+    print(
+        f"商品图片：成功 {len(images)}，失败 {requested - len(images)}，"
+        f"无图 {len(products) - requested}"
+    )
+    return sorted(images)
 
 
 def send_notification(
