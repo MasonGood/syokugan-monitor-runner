@@ -304,6 +304,13 @@
     "2607183",
     "2607184",
     "2607185",
+    "2607186",
+    "2607187",
+    "2607188",
+    "2607189",
+    "2607190",
+    "2607191",
+    "2607192",
     "2607194",
     "2607222",
     "2607229",
@@ -368,6 +375,8 @@
     "2608158",
     "2608159",
     "2608160",
+    "2608161",
+    "2608162",
     "2608163",
     "2608164",
     "2608165",
@@ -618,7 +627,25 @@
     "2612092",
     "2612093",
     "2612094",
+    "2612101",
+    "2612103",
+    "2612106",
+    "2612107",
+    "2612108",
+    "2612109",
+    "2612110",
+    "2612111",
+    "2612112",
+    "2612114",
+    "2612115",
+    "2612116",
+    "2612117",
+    "2612118",
+    "2612119",
+    "2612123",
+    "2612124",
     "2612128",
+    "2612138",
     "2612152",
     "2612154",
     "2612155",
@@ -945,6 +972,62 @@
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2607184/icon_2607184.png"
     },
+    "hc1:2607186": {
+      "code": "2607186",
+      "title": "にゃんこ大戦争 チョコボックス フィギュアコレクション２",
+      "release_date": "2027/01/11発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2607186",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2607186/icon_2607186.png"
+    },
+    "hc1:2607187": {
+      "code": "2607187",
+      "title": "仮面ライダー ソフビパッケージチャーム2＆チョコビスケット",
+      "release_date": "2027/01/11発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2607187",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2607187/icon_2607187.png"
+    },
+    "hc1:2607188": {
+      "code": "2607188",
+      "title": "デジヴァイス パッケージチャーム＆ビスケット",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2607188",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2607188/icon_2607188.png"
+    },
+    "hc1:2607189": {
+      "code": "2607189",
+      "title": "サンリオキャラクターズ トゥーンカロン＆ふわもぎゅグミ",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2607189",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2607189/icon_2607189.png"
+    },
+    "hc1:2607190": {
+      "code": "2607190",
+      "title": "もっちりころりんmeets 忍たま乱太郎",
+      "release_date": "2027/01/11発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2607190",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2607190/icon_2607190.png"
+    },
+    "hc1:2607191": {
+      "code": "2607191",
+      "title": "どうぶつの森 チョコボックス ボックスフィギュアコレクション",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2607191",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2607191/icon_2607191.png"
+    },
+    "hc1:2607192": {
+      "code": "2607192",
+      "title": "たまごっち ぴたっとフレーム ビスケット",
+      "release_date": "2027/01/11発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2607192",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2607192/icon_2607192.png"
+    },
     "hc1:2608007": {
       "code": "2608007",
       "title": "くるくる回る、しあわせ一皿 くら寿司",
@@ -1129,6 +1212,62 @@
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2608158/icon_2608158.png"
     },
+    "hc1:2608159": {
+      "code": "2608159",
+      "title": "ロリポップチョコチャーム お茶犬",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2608159",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2608159/icon_2608159.png"
+    },
+    "hc1:2608160": {
+      "code": "2608160",
+      "title": "プリキュア ふわキュアマスコット",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2608160",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2608160/icon_2608160.png"
+    },
+    "hc1:2608161": {
+      "code": "2608161",
+      "title": "プリキュアスターギャラリー 名探偵プリキュア！1",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2608161",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2608161/icon_2608161.png"
+    },
+    "hc1:2608162": {
+      "code": "2608162",
+      "title": "プリキュアスターギャラリー 名探偵プリキュア！2",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2608162",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2608162/icon_2608162.png"
+    },
+    "hc1:2608163": {
+      "code": "2608163",
+      "title": "サンリオキャラクターズ キャラパキ ラバマスつきVer.",
+      "release_date": "2027/01/11発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2608163",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2608163/icon_2608163.png"
+    },
+    "hc1:2608164": {
+      "code": "2608164",
+      "title": "bitlotガンダム③",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2608164",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2608164/icon_2608164.png"
+    },
+    "hc1:2608165": {
+      "code": "2608165",
+      "title": "【再販】 bitlotガンダム①",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2608165",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2608165/icon_2608165.png"
+    },
     "hc1:2608231": {
       "code": "2608231",
       "title": "海上自衛隊横須賀基地",
@@ -1289,6 +1428,86 @@
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609099/icon_2609099.png"
     },
+    "hc1:2609188": {
+      "code": "2609188",
+      "title": "にふぉるめーしょん 鋼の錬金術師シールウエハース",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609188",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609188/icon_2609188.png"
+    },
+    "hc1:2609189": {
+      "code": "2609189",
+      "title": "にふぉるめーしょん NARUTO－ナルト－ 疾風伝 忍界シール6",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609189",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609189/icon_2609189.png"
+    },
+    "hc1:2609190": {
+      "code": "2609190",
+      "title": "バイオハザード30TH Anniversary カードウ",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609190",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609190/icon_2609190.png"
+    },
+    "hc1:2609191": {
+      "code": "2609191",
+      "title": "『THE RIBBON HERO リボンヒーロー』 ウエハ",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609191",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609191/icon_2609191.png"
+    },
+    "hc1:2609192": {
+      "code": "2609192",
+      "title": "リラックマ×ハイキュー!！ カードソフトクッキー",
+      "release_date": "2027/01/11発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609192",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609192/icon_2609192.png"
+    },
+    "hc1:2609193": {
+      "code": "2609193",
+      "title": "サンリオキャラクターズ ウエハース13",
+      "release_date": "2027/01/18発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609193",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609193/icon_2609193.png"
+    },
+    "hc1:2609194": {
+      "code": "2609194",
+      "title": "たまごっち みまもりししゅーちゃーむ＆グミ",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609194",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609194/icon_2609194.png"
+    },
+    "hc1:2609195": {
+      "code": "2609195",
+      "title": "ポケモンスケールワールドミアレシティ",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609195",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609195/icon_2609195.png"
+    },
+    "hc1:2609196": {
+      "code": "2609196",
+      "title": "ポケモンスケールワールド ミアレシティセット",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609196",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609196/icon_2609196.png"
+    },
+    "hc1:2609197": {
+      "code": "2609197",
+      "title": "【再販】FW GUNDAM CONVERGE #4",
+      "release_date": "2027/01/11発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609197",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609197/icon_2609197.png"
+    },
     "hc1:2609223": {
       "code": "2609223",
       "title": "モバイルステッカーコレクション＋HUNTER×HUNTER2",
@@ -1312,6 +1531,14 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2609230",
       "section": "hc1",
       "image_url": "https://syokugan-ohkoku.com/shohin/2609230/icon_2609230.png"
+    },
+    "hc1:2609239": {
+      "code": "2609239",
+      "title": "ミュージカル『刀剣乱舞』真剣乱舞祭2026ツインウエハース",
+      "release_date": "2027/01/25発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2609239",
+      "section": "hc1",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2609239/icon_2609239.png"
     },
     "hc1:2609243": {
       "code": "2609243",
@@ -1649,6 +1876,142 @@
       "section": "hc3",
       "image_url": "https://syokugan-ohkoku.com/shohin/2612094/icon_2612094.png"
     },
+    "hc3:2612101": {
+      "code": "2612101",
+      "title": "学園アイドルマスター ウエハース５ 〔2027/1/8締切〕",
+      "release_date": "2027/04発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612101",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612101/icon_2612101.png"
+    },
+    "hc3:2612103": {
+      "code": "2612103",
+      "title": "名探偵コナンAPTX（アポトキシン）4869 グミ～2027～ 〔2027/1/8締切〕",
+      "release_date": "2027/04発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612103",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612103/icon_2612103.png"
+    },
+    "hc3:2612106": {
+      "code": "2612106",
+      "title": "にふぉるめーしょん ジョジョの奇妙な冒険シールウエハース ～The Animat 〔2027/1/8締切〕",
+      "release_date": "2027/05発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612106",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612106/icon_2612106.png"
+    },
+    "hc3:2612107": {
+      "code": "2612107",
+      "title": "ミュージカル『テニスの王子様』4thシーズン ツインウエハース A 〔2027/1/8締切〕",
+      "release_date": "2027/05発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612107",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612107/icon_2612107.png"
+    },
+    "hc3:2612108": {
+      "code": "2612108",
+      "title": "ミュージカル『テニスの王子様』4thシーズン ツインウエハース B 〔2027/1/8締切〕",
+      "release_date": "2027/05発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612108",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612108/icon_2612108.png"
+    },
+    "hc3:2612109": {
+      "code": "2612109",
+      "title": "もっと！にゃんこ大戦争ウエハース 〔2027/1/8締切〕",
+      "release_date": "2027/05発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612109",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612109/icon_2612109.png"
+    },
+    "hc3:2612110": {
+      "code": "2612110",
+      "title": "モンスターハンター 尻尾チャームコレクション 〔2027/1/8締切〕",
+      "release_date": "2027/05発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612110",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612110/icon_2612110.png"
+    },
+    "hc3:2612111": {
+      "code": "2612111",
+      "title": "クレヨンしんちゃん ダブルチャームグミ 〔2027/1/8締切〕",
+      "release_date": "2027/05発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612111",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612111/icon_2612111.png"
+    },
+    "hc3:2612112": {
+      "code": "2612112",
+      "title": "サンリオキャラクターズ ぷっくりラバマスグミ8 〔2027/1/8締切〕",
+      "release_date": "2027/05発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612112",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612112/icon_2612112.png"
+    },
+    "hc3:2612114": {
+      "code": "2612114",
+      "title": "Twinkle Dolly 星のカービィ 〔2027/1/8締切〕",
+      "release_date": "2027/06発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612114",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612114/icon_2612114.png"
+    },
+    "hc3:2612115": {
+      "code": "2612115",
+      "title": "ケロロ軍曹☆マスコット＆グミ その2であります！ 〔2027/1/8締切〕",
+      "release_date": "2027/06発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612115",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612115/icon_2612115.png"
+    },
+    "hc3:2612116": {
+      "code": "2612116",
+      "title": "ぎょうざコット サンリオキャラクターズ 〔2027/1/8締切〕",
+      "release_date": "2027/06発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612116",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612116/icon_2612116.png"
+    },
+    "hc3:2612117": {
+      "code": "2612117",
+      "title": "サンリオキャラクターズ フロッキーラバーチャームグミ 〔2027/1/8締切〕",
+      "release_date": "2027/06発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612117",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612117/icon_2612117.png"
+    },
+    "hc3:2612118": {
+      "code": "2612118",
+      "title": "にゅ～!たまごっちフレンズ２ 〔2027/1/8締切〕",
+      "release_date": "2027/06発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612118",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612118/icon_2612118.png"
+    },
+    "hc3:2612119": {
+      "code": "2612119",
+      "title": "チョコボーロ モンチッチ 〔2027/1/8締切〕",
+      "release_date": "2027/06発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612119",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612119/icon_2612119.png"
+    },
+    "hc3:2612123": {
+      "code": "2612123",
+      "title": "SMP コン・バトラーV 50thレガシー Ver. 〔2027/1/8締切〕",
+      "release_date": "2027/07発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612123",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612123/icon_2612123.png"
+    },
+    "hc3:2612124": {
+      "code": "2612124",
+      "title": "もっちりころりん♪ねこ 2 〔2027/1/8締切〕",
+      "release_date": "2027/07発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612124",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612124/icon_2612124.png"
+    },
     "hc3:2612128": {
       "code": "2612128",
       "title": "劇場版魔法少女まどか☆マギカ〈ワルプルギスの廻天〉ロングステッカーガム 〔2027/1/13締切〕",
@@ -1656,6 +2019,14 @@
       "url": "https://syokugan-ohkoku.com/item.php?code=2612128",
       "section": "hc3",
       "image_url": "https://syokugan-ohkoku.com/shohin/2612128/icon_2612128.png"
+    },
+    "hc3:2612138": {
+      "code": "2612138",
+      "title": "にふぉるめーしょん ワンピース大海賊シールウエハースLOG.17 〔2027/1/8締切〕",
+      "release_date": "2027/04発売",
+      "url": "https://syokugan-ohkoku.com/item.php?code=2612138",
+      "section": "hc3",
+      "image_url": "https://syokugan-ohkoku.com/shohin/2612138/icon_2612138.png"
     },
     "hc3:2612152": {
       "code": "2612152",
